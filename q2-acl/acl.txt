@@ -1,0 +1,5 @@
+user user1
+topic write outside_temp
+
+user user2
+topic read outside_temp

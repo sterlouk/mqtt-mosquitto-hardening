@@ -1,0 +1,8 @@
+# never commit key material or credential hashes
+certs/
+*.key
+*.csr
+*.srl
+passwd.txt
+demo_passwd.txt
+__pycache__/
